@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wait! Last chance: the Air Fryer Bible for $19</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<!-- KashPay: processa o upsell com 1 clique (não remova) -->
+<script src="https://checkout.kashpay.com/scripts/upsell-processor.js"></script>
+<style>
+:root{
+  --bg:#0A0F0C;--card:#111814;--raise:#16201A;--line:rgba(34,197,94,.22);
+  --g:#22C55E;--gl:#4ADE80;--text:#F4F7F5;--muted:#9AA8A0;--orange:#F97316;--gold:#FACC15;
+  --serif:'Playfair Display',Georgia,serif;--sans:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+main{max-width:600px;margin:0 auto;padding:0 18px 40px}
+b,strong{color:#fff}
+.g{color:var(--g)} .o{color:var(--orange)}
+
+/* barra de progresso do pedido */
+.steps{position:sticky;top:0;z-index:10;background:rgba(10,15,12,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.steps .in{max-width:600px;margin:0 auto;padding:10px 14px;display:flex;justify-content:center;gap:6px;align-items:center;font-size:10.5px;font-weight:700;letter-spacing:.3px;color:var(--muted);text-transform:uppercase}
+.steps .s{display:flex;align-items:center;gap:5px;flex:0 1 auto;min-width:0}
+.steps .s i{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;flex-shrink:0;border:1.5px solid var(--muted)}
+.steps .s.done{color:var(--g)} .steps .s.done i{background:var(--g);border-color:var(--g);color:#04130A}
+.steps .s.now{color:#fff} .steps .s.now i{border-color:var(--orange);color:var(--orange)}
+.steps .bar{height:2px;flex:.25;min-width:8px;background:var(--line)}
+.steps span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.alert{margin-top:16px;padding:12px 14px;border-radius:14px;background:rgba(249,115,22,.1);border:1px solid rgba(249,115,22,.35);font-size:13.5px;text-align:center;color:#FFD9BF}
+.alert b{color:#fff}
+
+.pill{display:inline-block;padding:6px 12px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;background:rgba(34,197,94,.12);color:var(--gl);border:1px solid var(--line)}
+.pill.o{background:rgba(249,115,22,.12);color:#FDBA74;border-color:rgba(249,115,22,.35)}
+
+h1{font-family:var(--serif);font-size:clamp(29px,7.6vw,40px);line-height:1.12;font-weight:800;margin-top:16px;letter-spacing:-.3px}
+h2{font-family:var(--serif);font-size:clamp(24px,6.4vw,32px);line-height:1.18;font-weight:700;margin-top:46px;letter-spacing:-.2px}
+.lead{font-size:16.5px;color:#D6DFDA;margin-top:14px}
+p{margin-top:14px;font-size:15.5px;color:#D6DFDA}
+.center{text-align:center}
+
+/* mockup do produto (feito em CSS) */
+.hero{margin-top:22px;border-radius:24px;padding:26px 18px 22px;background:radial-gradient(120% 90% at 50% 0%,rgba(249,115,22,.22),rgba(17,24,20,0) 60%),var(--card);border:1px solid var(--line);position:relative;overflow:hidden}
+.mock{display:flex;justify-content:center;align-items:center;gap:0;height:280px;position:relative}
+.book{width:170px;height:238px;border-radius:6px 14px 14px 6px;position:relative;transform:perspective(900px) rotateY(-14deg);box-shadow:18px 22px 40px rgba(0,0,0,.55),inset 6px 0 0 rgba(0,0,0,.25);
+  background:linear-gradient(160deg,#1C130C 0%,#2A1608 40%,#0E0B08 100%);border:1px solid rgba(249,115,22,.45);padding:16px 14px;display:flex;flex-direction:column;z-index:2}
+.book small{font-size:8.5px;letter-spacing:2px;color:#FDBA74;font-weight:800}
+.book b{font-family:var(--serif);font-size:23px;line-height:1.02;margin-top:8px;display:block}
+.book b em{font-style:normal;color:var(--orange)}
+.book .em{font-size:52px;margin-top:auto;text-align:center;filter:drop-shadow(0 6px 14px rgba(249,115,22,.45))}
+.book .ft{font-size:7px;letter-spacing:1.1px;white-space:nowrap;color:var(--muted);text-align:center;margin-top:6px;font-weight:700}
+.phone{width:120px;height:236px;border-radius:22px;background:#050806;border:3px solid #26302A;margin-left:-26px;margin-bottom:-6px;transform:rotate(7deg);box-shadow:0 18px 40px rgba(0,0,0,.6);padding:10px 8px;z-index:3;position:relative;overflow:hidden}
+.phone .scr{background:var(--bg);border-radius:14px;height:100%;padding:10px 8px;font-size:7.5px}
+.phone .t{font-family:var(--serif);font-size:11px;font-weight:700;line-height:1.1}
+.phone .row{display:flex;gap:5px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px;margin-top:5px}
+.phone .row span{font-size:13px}
+.phone .row div{line-height:1.2;color:#cfd8d3}
+.phone .row div i{display:block;font-style:normal;color:var(--g);font-weight:700}
+.badge{position:absolute;top:16px;right:14px;width:84px;height:84px;border-radius:50%;background:var(--orange);color:#1A0B02;display:grid;place-items:center;text-align:center;font-weight:900;line-height:1;transform:rotate(10deg);box-shadow:0 10px 26px rgba(249,115,22,.45);z-index:4}
+.badge small{display:block;font-size:9.5px;letter-spacing:.6px}
+.badge b{color:#1A0B02;font-size:24px;display:block;margin:2px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+.stats div{background:var(--raise);border:1px solid var(--line);border-radius:14px;padding:11px 6px;text-align:center}
+.stats b{display:block;font-size:19px;color:var(--gl)}
+.stats span{font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.3px}
+
+/* CTA */
+.cta{margin-top:24px;text-align:center}
+.yes{font-family:var(--sans);display:block;width:100%;border:0;cursor:pointer;border-radius:18px;padding:18px 16px;background:linear-gradient(180deg,#2BD468,#16A34A);color:#04130A;font-size:18.5px;font-weight:800;letter-spacing:.2px;line-height:1.25;box-shadow:0 12px 30px rgba(34,197,94,.35),inset 0 -3px 0 rgba(0,0,0,.18);animation:pulse 2.2s infinite}
+.yes small{display:block;font-size:12.5px;font-weight:600;opacity:.85;margin-top:3px}
+.yes:active{transform:translateY(1px)}
+@keyframes pulse{0%,100%{box-shadow:0 12px 30px rgba(34,197,94,.35),0 0 0 0 rgba(34,197,94,.45)}50%{box-shadow:0 12px 30px rgba(34,197,94,.35),0 0 0 12px rgba(34,197,94,0)}}
+@media (prefers-reduced-motion:reduce){.yes{animation:none}}
+.no{font-family:var(--sans);display:block;margin:14px auto 0;background:none;border:0;color:var(--muted);font-size:13.5px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px;line-height:1.4}
+.trust{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:12px;font-size:12px;color:var(--muted)}
+.trust span{display:flex;align-items:center;gap:5px}
+.trust svg{width:14px;height:14px;stroke:var(--g)}
+
+/* dores */
+.pain{margin-top:18px;display:grid;gap:10px}
+.pain div{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid rgba(239,68,68,.25);border-radius:16px;padding:14px;font-size:15px;color:#E6ECE8}
+.pain div i{font-style:normal;font-size:20px;line-height:1.2}
+
+/* receitas */
+.rec{margin-top:18px;display:grid;gap:12px}
+.r{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+.r .e{width:64px;height:64px;border-radius:16px;background:radial-gradient(circle at 50% 35%,rgba(249,115,22,.3),var(--raise));display:grid;place-items:center;font-size:32px;flex-shrink:0}
+.r h3{font-size:16px;line-height:1.25}
+.r p{margin-top:4px;font-size:13px;color:var(--muted)}
+.r .m{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.r .m span{font-size:11.5px;font-weight:700;padding:4px 8px;border-radius:8px;background:var(--raise);color:#cfd8d3}
+.r .m span.p{color:var(--gl);background:rgba(34,197,94,.1)}
+
+/* benefícios */
+.ben{margin-top:18px;display:grid;gap:10px}
+.ben div{display:flex;gap:12px;align-items:flex-start;padding:4px 2px;font-size:15.5px;color:#E6ECE8}
+.ben div i{width:26px;height:26px;border-radius:50%;background:var(--g);color:#04130A;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:14px;flex-shrink:0;margin-top:1px}
+
+/* comparação */
+.cmp{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cmp>div{border-radius:18px;padding:16px 14px;border:1px solid var(--line);background:var(--card)}
+.cmp>div.bad{border-color:rgba(239,68,68,.3)}
+.cmp>div.good{border-color:var(--g);background:linear-gradient(180deg,rgba(34,197,94,.12),var(--card))}
+.cmp h4{font-size:13px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+.cmp .good h4{color:var(--gl)}
+.cmp .big{font-size:30px;font-weight:800;margin-top:6px;color:#fff}
+.cmp ul{list-style:none;margin-top:8px;font-size:13px;color:#cfd8d3;display:grid;gap:5px}
+
+/* oferta */
+.offer{margin-top:46px;border-radius:24px;padding:22px 18px;background:linear-gradient(180deg,rgba(249,115,22,.12),rgba(17,24,20,1) 45%);border:1.5px solid rgba(249,115,22,.5)}
+.offer h2{margin-top:10px}
+.stack{margin-top:16px;display:grid;gap:8px}
+.stack div{display:flex;justify-content:space-between;gap:10px;font-size:14.5px;padding:10px 12px;border-radius:12px;background:rgba(0,0,0,.25);color:#E6ECE8}
+.stack div b{white-space:nowrap}
+.price{text-align:center;margin-top:18px}
+.price .now{font-size:52px;font-weight:900;line-height:1;color:#fff;letter-spacing:-1px}
+.price .now sup{font-size:22px;vertical-align:top;position:relative;top:8px;margin-right:2px}
+.price small{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+
+/* FAQ */
+.faq{margin-top:18px;display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+summary{cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--g);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{font-size:14.5px;margin-top:10px}
+
+.disc{margin-top:36px;font-size:11.5px;color:#6E7C74;text-align:center;line-height:1.6}
+</style>
+</head>
+<body>
+
+<div class="steps"><div class="in">
+  <div class="s done"><i>✓</i><span>Confirmed</span></div><div class="bar"></div>
+  <div class="s now"><i>2</i><span>Last chance</span></div><div class="bar"></div>
+  <div class="s"><i>3</i><span>Access</span></div>
+</div></div>
+
+<main>
+  <div class="alert">⚠️ <b>Wait! Before you go...</b><br>We get it, $24 felt like a lot. So here's a one-time price we only show on this page: <b>the Air Fryer Bible for just $19.</b></div>
+
+  <div class="center" style="margin-top:22px"><span class="pill o">One-time discount · Only on this page</span></div>
+  <h1 class="center"><span class="o">$19 instead of $24:</span> Never wonder <span class="o">"what's for dinner?"</span> again: <span class="g">5 high-protein dinners</span> ready in 15 minutes or less</h1>
+  <p class="lead center">Add <b>The 15-Minute High-Protein Air Fryer Bible</b> to your membership: 5 crispy, takeout-style dinners with <b>36–42 g of protein each</b> and around 450 calories, straight from your air fryer.</p>
+
+  <div class="hero">
+    <div class="badge"><div><small><s>$24</s> NOW</small><b>$19</b><small>ONE-TIME</small></div></div>
+    <div class="mock">
+      <div class="book">
+        <small>LEANPREP CLUB · BONUS</small>
+        <b>The <em>15-Minute</em> High-Protein Air Fryer Bible</b>
+        <div class="em">🔥</div>
+        <div class="ft">5 FAST FAT-LOSS DINNERS</div>
+      </div>
+      <div class="phone"><div class="scr">
+        <div class="t">Air Fryer Bible</div>
+        <div class="row"><span>🍗</span><div>Honey-Garlic Bites<i>41 g protein</i></div></div>
+        <div class="row"><span>🐟</span><div>Cajun Salmon<i>10 min</i></div></div>
+        <div class="row"><span>🥩</span><div>Steak Bites<i>42 g protein</i></div></div>
+        <div class="row"><span>🌯</span><div>Taco Taquitos<i>12 min</i></div></div>
+        <div class="row"><span>🍠</span><div>Buffalo Potato<i>39 g protein</i></div></div>
+      </div></div>
+    </div>
+    <div class="stats">
+      <div><b>10–15</b><span>MINUTES</span></div>
+      <div><b>36–42 g</b><span>PROTEIN</span></div>
+      <div><b>~430</b><span>CALORIES</span></div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <button type="button" class="yes" onclick="acceptUpsell('https://checkout.kashpay.com/u/SEU-LINK-DOWNSELL-AIRFRYER')">YES! ADD IT TO MY ORDER FOR $19<small>One click · No need to re-enter your card</small></button>
+    <button type="button" class="no" onclick="declineUpsell('https://checkout.kashpay.com/u/SEU-LINK-DOWNSELL-AIRFRYER')">No thanks, I'll pass on this discount</button>
+    <div class="trust">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>Instant unlock in your app</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Secure payment</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>No subscription</span>
+    </div>
+  </div>
+
+  <h2>Be honest: <span class="o">when does your plan usually fall apart?</span></h2>
+  <p>For most of us it isn't breakfast. It isn't lunch. It's <b>7 p.m.</b>, when you're tired and hungry, and the easiest option is the delivery app.</p>
+  <div class="pain">
+    <div><i>😩</i>You get home exhausted and the last thing you want is a 45-minute recipe.</div>
+    <div><i>🍕</i>"Just this once" turns into takeout three times a week, and $30 a night.</div>
+    <div><i>🥗</i>"Healthy" dinners that leave you hungry, so you're raiding the pantry at 10 p.m.</div>
+    <div><i>🔁</i>Plain chicken and broccoli, again, until you finally give up.</div>
+  </div>
+  <p>Your LeanPrep plan already tells you what to eat. <b>The Air Fryer Bible makes the hardest meal of the day the easiest one.</b> Toss, set the timer, walk away. Dinner is crispy, golden and high-protein in about the time it takes to set the table.</p>
+
+  <h2>Here's what's inside <span class="g">the Air Fryer Bible</span></h2>
+  <p>5 high-protein, takeout-style dinners. Every recipe uses everyday supermarket ingredients, with US and metric measurements.</p>
+  <div class="rec">
+    <div class="r"><div class="e">🍗</div><div><h3>Crispy Honey-Garlic Chicken Bites</h3><p>Sticky, sweet-and-savory like your favorite takeout, with a fraction of the oil.</p><div class="m"><span class="p">41 g protein</span><span>430 kcal</span><span>12 min</span></div></div></div>
+    <div class="r"><div class="e">🐟</div><div><h3>10-Minute Cajun Salmon &amp; Green Beans</h3><p>A complete dinner cooked side by side in one basket. Nothing to wash but a plate.</p><div class="m"><span class="p">37 g protein</span><span>440 kcal</span><span>10 min</span></div></div></div>
+    <div class="r"><div class="e">🍠</div><div><h3>Buffalo Chicken Loaded Sweet Potato</h3><p>All the game-day flavor, piled onto a crispy-skinned sweet potato.</p><div class="m"><span class="p">39 g protein</span><span>420 kcal</span><span>15 min</span></div></div></div>
+    <div class="r"><div class="e">🥩</div><div><h3>Garlic Parmesan Steak Bites</h3><p>Steakhouse taste on a Tuesday night, juicy inside and seared outside.</p><div class="m"><span class="p">42 g protein</span><span>450 kcal</span><span>10 min</span></div></div></div>
+    <div class="r"><div class="e">🌯</div><div><h3>Crispy Turkey Taco Taquitos</h3><p>Crunchy, cheesy and made for dipping. A family favorite that happens to be lean.</p><div class="m"><span class="p">36 g protein</span><span>410 kcal</span><span>12 min</span></div></div></div>
+  </div>
+
+  <h2>Why members love it</h2>
+  <div class="ben">
+    <div><i>✓</i><span><b>Dinner in 15 minutes or less:</b> faster than waiting for a delivery driver.</span></div>
+    <div><i>✓</i><span><b>36–42 g of protein per plate</b> to help keep you full through the evening, so you're not snacking at 10 p.m.</span></div>
+    <div><i>✓</i><span><b>Around 410–450 calories:</b> a satisfying dinner that fits easily into your daily plan.</span></div>
+    <div><i>✓</i><span><b>Crispy without deep-frying:</b> 1 teaspoon of oil instead of a pan full.</span></div>
+    <div><i>✓</i><span><b>Right inside your LeanPrep app,</b> in the Recipes tab. Same login, nothing extra to download.</span></div>
+    <div><i>✓</i><span><b>Pay once, keep it forever.</b> No subscription, no recurring charge.</span></div>
+  </div>
+
+  <h2>Do the math</h2>
+  <div class="cmp">
+    <div class="bad"><h4>One takeout night</h4><div class="big">$25–35</div><ul><li>❌ 1,000+ calories</li><li>❌ 30–45 min wait</li><li>❌ Gone in one meal</li></ul></div>
+    <div class="good"><h4>Air Fryer Bible</h4><div class="big">$19</div><ul><li>✅ ~430 calories</li><li>✅ Ready in 10–15 min</li><li>✅ Yours to cook again and again</li></ul></div>
+  </div>
+  <p class="center" style="font-size:14px;color:var(--muted)">Takeout prices and calories are typical estimates and vary by restaurant and order.</p>
+
+  <div class="offer">
+    <div class="center"><span class="pill o">Your one-click add-on</span></div>
+    <h2 class="center">Add the Air Fryer Bible to your order now</h2>
+    <div class="stack">
+      <div><span>🔥 5 high-protein air fryer dinners</span><b>Included</b></div>
+      <div><span>📱 Unlocked inside your LeanPrep app</span><b>Included</b></div>
+      <div><span>🇺🇸 🌍 US &amp; metric measurements</span><b>Included</b></div>
+      <div><span>♾️ Lifetime access, one payment</span><b>Included</b></div>
+    </div>
+    <div class="price"><div style="color:var(--muted);font-size:18px;font-weight:700"><s>$24</s></div><div class="now"><sup>$</sup>19</div><small>One-time payment · Charged to the card you just used</small></div>
+    <div class="cta" style="margin-top:16px">
+      <button type="button" class="yes" onclick="acceptUpsell('https://checkout.kashpay.com/u/SEU-LINK-DOWNSELL-AIRFRYER')">YES! ADD IT TO MY ORDER FOR $19<small>One click · Instant access in your app</small></button>
+      <button type="button" class="no" onclick="declineUpsell('https://checkout.kashpay.com/u/SEU-LINK-DOWNSELL-AIRFRYER')">No thanks, I'll skip this offer</button>
+    </div>
+  </div>
+
+  <h2>Questions?</h2>
+  <div class="faq">
+    <details><summary>How do I get it after I click "Yes"?</summary><p>It's added to the same order. Open your LeanPrep app with the email you used at checkout, go to <b>Recipes › Bonus upgrades</b>, and the Air Fryer Bible will be unlocked there.</p></details>
+    <details><summary>Is this a subscription?</summary><p>No. It's a single $19 payment. You keep the recipes for as long as you have your LeanPrep app. There's no recurring charge.</p></details>
+    <details><summary>Do I need an air fryer?</summary><p>The recipes are written for an air fryer, which is what makes them so fast and crispy. If you don't have one, most of them can be made in a regular oven with a few extra minutes of cooking.</p></details>
+    <details><summary>Are the ingredients hard to find?</summary><p>Not at all. Chicken, salmon, sirloin, sweet potatoes, green beans, tortillas and pantry seasonings, all from any regular supermarket.</p></details>
+    <details><summary>Will I have to enter my card again?</summary><p>No. Clicking "Yes" adds it to your order with the payment method you just used.</p></details>
+  </div>
+
+  <div class="offer" style="margin-top:34px;padding:18px">
+    <p class="center" style="margin-top:0;font-size:16px"><b>Tonight's dinner could be ready in 15 minutes.</b><br>Add the Air Fryer Bible for $19, once.</p>
+    <div class="cta" style="margin-top:14px">
+      <button type="button" class="yes" onclick="acceptUpsell('https://checkout.kashpay.com/u/SEU-LINK-DOWNSELL-AIRFRYER')">YES! ADD IT FOR $19</button>
+      <button type="button" class="no" onclick="declineUpsell('https://checkout.kashpay.com/u/SEU-LINK-DOWNSELL-AIRFRYER')">No thanks, continue to my order</button>
+    </div>
+  </div>
+
+  <p class="disc">Nutrition values are estimates per serving and depend on the exact ingredients used. This content is for educational and culinary purposes only and does not constitute medical or nutritional advice. Individual results vary. Consult a qualified professional before changing your diet, especially if you have a medical condition.<br><br>© LeanPrep Club · All rights reserved.</p>
+</main>
+</body>
+</html>
